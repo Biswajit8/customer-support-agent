@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+groq
+pydantic
+python-dotenv
+langchain-core
+langchain-text-splitters
+langchain-community
+fastembed
+faiss-cpu
+requests
+langgraph
+streamlit

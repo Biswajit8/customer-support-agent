@@ -1,0 +1,9 @@
+ShopEase Shipping Policy
+
+Standard delivery takes 5 to 7 business days.
+Express delivery takes 2 to 3 business days and costs Rs 150 extra.
+A tracking link is sent by email and SMS once the order ships.
+Order status can also be checked in My Orders under "Track Order".
+If an order has not arrived 3 days after the estimated delivery date,
+it is treated as delayed and escalated to a human agent.
+Customers who ask where their order is can check the delivery status and location under "Track Order".
