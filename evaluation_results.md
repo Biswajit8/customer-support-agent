@@ -9,7 +9,7 @@
 | Planner intent accuracy | 44/44 (100%) |
 | Answer / escalate decision accuracy | 44/44 (100%) |
 | Policy fact accuracy, with RAG | 28/28 (100%) |
-| Policy fact accuracy, plain LLM (no RAG) | 11/28 (39%) |
+| Policy fact accuracy, plain LLM (no RAG) | 12/28 (43%) |
 
 ## Failures
 None
